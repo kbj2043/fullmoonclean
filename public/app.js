@@ -17,7 +17,7 @@ document.addEventListener('pointerdown', (event) => {
   }
 });
 
-const desktop = window.matchMedia('(min-width: 761px)');
-desktop.addEventListener('change', () => {
-  if (desktop.matches) mobileMenu.open = false;
+const compactNavigation = window.matchMedia('(max-width: 850px)');
+compactNavigation.addEventListener('change', (event) => {
+  if (!event.matches) mobileMenu.open = false;
 });

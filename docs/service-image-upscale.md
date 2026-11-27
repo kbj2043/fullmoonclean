@@ -1,6 +1,6 @@
 # 주요 서비스 사진 보정
 
-- 작업일: 2026-11-03
+- 최초 작업일: 2026-11-03
 - 방식: 내장 image_gen 도구로 전단지 사진 6종을 각각 고해상도로 보정했다.
 - 입력: public/assets/flyer-reference.jpeg의 사진 영역(각 약 194×97px)
 - 결과: 각 1774×887px. 장면과 구도를 유지하도록 요청하되 AI 보정 과정에서 세부 묘사가 재구성된다.
@@ -54,12 +54,12 @@ Edit target: ONLY the specified small photograph within the attached cleaning-co
 ## parking
 
 - 웹 파일: public/assets/services/parking.jpg
-- 생성 원본: /Users/kakao/.codex/generated_images/01a19f99-99b9-7ec3-a752-e2d2a037b8b8/exec-a512d74f-45fc-4d95-b77f-59d73aad5695.png
+- 2026-11-27에 새 전단지(사진 1.jpg)의 하단 가운데 사진을 내장 이미지 생성 도구로 보정해 교체했다. 결과는 1774×887px JPEG다.
 
 ### 사용한 프롬프트
 
 ```text
-Edit target: ONLY the specified small photograph within the attached cleaning-company flyer; the rest of the flyer is solely a locator/reference and must NOT be included in the output. Restore and upscale this exact photograph to a standalone high-resolution photorealistic landscape website image, approximately 1536×768 pixels (2:1 aspect ratio). Target: BOTTOM MIDDLE of the six-photo major-services grid, titled 주차장 정리. Exact photo rectangle x=294,y=800,w=194,h=97 in the 794×1123 flyer. Underground parking garage, grey concrete floor reflecting overhead fluorescent fixtures, cleaning trolley at left, rear/side of worker wearing blue shirt and dark trousers at right pushing a wide flat mop. Parked cars and structural columns in background. Preserve the original photograph's scene, viewpoint, action, object placement, color palette and lighting as faithfully as possible. Improve fine material detail, realistic textures and edge clarity; remove JPEG compression, blur and pixelation naturally. Keep the same crop; do not invent extra subjects or change the cleaning equipment. Output ONE full-bleed rectangular photograph only. No text, labels, watermarks, frames, rounded corners, graphic icons, flyer elements, cartoon rendering, excessive HDR, halos, oversharpening, or collages.
+Use case: precise-object-edit. Extract and restore only the lower-middle photograph labeled 주차장 정리 in the attached 905 × 1280 flyer (approximately x=335–565, y=805–939) as a sharp, full-bleed, 2:1 landscape website image. Match the original framing and scene closely: in daylight, a worker in blue workwear at right sweeps gray outdoor parking pavement with a long wooden-handled black push broom; a gray wall and dark entrance door are behind the worker, with yellow-and-black wheel stops, green shrubs, and a sliver of a white car at left. Preserve the worker's pose, broom, layout, and colors. Reframe minimally to fit 2:1, keeping the broom head fully visible and the worker's face out of frame as in the original. No text, flyer graphics, borders, logos, or added objects.
 ```
 
 ## elevator
