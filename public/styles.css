@@ -88,9 +88,9 @@ font-size:24px;
 font-weight:900;
 letter-spacing:-1.3px;
 white-space:nowrap}
-.brand-mark{width:39px;
-height:39px;
-color:var(--blue)}
+.brand-mark{width:46px;
+height:auto;
+flex:none}
 .brand small{font-size:12px;
 display:block;
 letter-spacing:.2px;
@@ -247,12 +247,8 @@ align-items:center;
 gap:12px;
 font-size:35px;
 letter-spacing:-1.5px}
-.contact .brand-mark{width:44px;
-height:44px;
-flex:none;
-padding:6px;
-border-radius:10px;
-background:var(--white)}
+.contact .brand-mark{width:48px;
+border-radius:10px}
 .contact p{font-size:14px;
 color:#dbe6ff;
 line-height:1.8;
@@ -284,8 +280,7 @@ h1{font-size:56px}
 .wrap{width:calc(100% - 40px)}
 .header-inner{height:72px}
 .brand{font-size:22px}
-.brand-mark{width:34px;
-height:34px}
+.brand-mark{width:41px}
 .brand small{display:none}
 .header-actions .btn{font-size:12px;
 padding:10px 12px;
@@ -403,8 +398,6 @@ animation:none!important}
 
     /* 전단지의 심벌, 캐릭터, 비눗방울 */
     .brand{color:#141414}
-.brand-mark{width:46px;
-height:39px}
 .brand small{letter-spacing:0}
 
     .hero{position:relative;
@@ -528,9 +521,7 @@ color:#2c70dc}
 to{transform:translateY(-13px)}
 }
 
-    @media(max-width:760px){.brand-mark{width:41px;
-height:34px}
-.brand small{letter-spacing:0}
+    @media(max-width:760px){.brand small{letter-spacing:0}
 .hero-art{padding-top:0;
 padding-bottom:11px}
 .mascot-stage{aspect-ratio:1.18/1;
@@ -608,9 +599,7 @@ will-change:auto}
   .mascot-image { width: 100%; height: calc(100% - 54px); object-fit: contain; object-position: center bottom; bottom: 54px; left: 0; transform: none; }
 }
 
-/* 가변 너비를 유지하며 로고와 서비스 안내의 가독성을 보완한다. */
-.brand-mark { object-fit: contain; }
-
+/* 가변 너비에 맞춰 서비스 안내의 가독성을 보완한다. */
 .service-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 30px; }
 .service-item { padding: 24px 0 28px; border-top: 1px solid var(--line); }
 .service-photo { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; margin-bottom: 20px; }
