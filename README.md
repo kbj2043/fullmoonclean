@@ -38,12 +38,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory public
 
 배포 대상은 **`public/` 폴더의 내용만**이다. `design/`, `docs/`, Git 메타데이터를 웹에 올리지 않는다.
 
-- 사이트 주소: [보름달 크린](https://kbj2043.github.io/fullmoonclean/)
+- 사이트 주소: [보름달 크린](https://fullmoonclean.com/)
 - 저장소: [kbj2043/fullmoonclean](https://github.com/kbj2043/fullmoonclean)
 - `main` 브랜치의 `public/`, 파일 검사 스크립트, 배포 워크플로가 변경되면 GitHub Actions가 검증 후 Pages에 배포한다. Actions 화면에서 수동 실행할 수도 있다.
-- 사용자 지정 도메인은 연결하지 않았다.
+- GitHub Pages의 사용자 지정 도메인은 `fullmoonclean.com`으로 설정한다. `www.fullmoonclean.com`은 기본 주소로 이동한다.
 - GitHub Pages와 기본 Python 미리보기 서버는 `_headers`를 적용하지 않는다. 현재 CSP와 리퍼러 정책은 HTML 메타 태그로 적용한다. HTTP 응답 전용 헤더가 필요한 호스팅으로 옮길 때는 `_headers`를 사용하고 실제 응답을 확인한다.
-- canonical URL, 공유 이미지, robots.txt와 sitemap은 현재 GitHub Pages 주소를 기준으로 설정한다. 도메인을 변경할 때 함께 갱신한다.
+- canonical URL, 공유 이미지, robots.txt와 sitemap은 `https://fullmoonclean.com/`을 기준으로 설정한다. 도메인을 변경할 때 함께 갱신한다.
 - 사업자 정보, 회사 소개, 실제 작업 사진과 로고 원본은 사용자에게 받은 사실만 반영한다.
 - 캐릭터는 전단지를 바탕으로 이미지 편집 도구가 만든 임시 편집본이다. 원본을 받으면 `public/assets/character.png`를 교체하고 이미지의 실제 크기도 수정한다.
 - 로고는 전단지의 집·반짝이 심벌을 바탕으로 재구성한 투명 SVG다. 헤더·탭 아이콘에서 같은 파일을 사용한다. 정식 로고 원본을 받으면 교체한다.
