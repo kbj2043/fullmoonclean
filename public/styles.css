@@ -562,7 +562,7 @@ will-change:auto}
 /* 실제 사이트의 내비게이션, FAQ, 상담 보조 기능 */
 [hidden] { display: none !important; }
 .svg-sprite { position: absolute; }
-.mobile-nav { display: none; }
+.mobile-nav, .mobile-blog-link { display: none; }
 .faq-section { padding-top: 10px; }
 .faq-layout { display: grid; grid-template-columns: .7fr 1.3fr; gap: 48px; }
 .faq-list { border-top: 1px solid var(--line); }
@@ -577,7 +577,20 @@ will-change:auto}
 @media (max-width: 850px) {
   .header-inner { position: relative; gap: 10px; }
   .nav { display: none; }
-  .mobile-nav { display: block; margin-left: auto; }
+  .mobile-nav { display: block; }
+  .mobile-blog-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    margin-left: auto;
+    padding-inline: 8px;
+    border-radius: 10px;
+    background: var(--pale);
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
   .mobile-nav summary { display: grid; place-items: center; height: 40px; width: 40px; cursor: pointer; list-style: none; border: 1px solid var(--line); border-radius: 10px; }
   .mobile-nav summary::-webkit-details-marker { display: none; }
   .mobile-nav[open] summary { color: var(--blue); background: var(--pale); }
